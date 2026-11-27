@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+<html lang="uz" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KOENIGSEGG — 0 dan 100 gacha To'liq Tarix | Shvetsiya Giperkarlari</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Orbitron (sarlavhalar) & Plus Jakarta Sans (asosiy matn) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Orbitron', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: '#0A0A0D',
+                        carbon: '#121217',
+                        slateDark: '#1A1A22',
+                        amberGold: '#F59E0B',
+                        amberGlow: '#D97706',
+                        ghostSilver: '#E2E8F0',
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Karbon tola teksturasi va maxsus vizual effektlar */
+        body {
+            background-color: #0A0A0D;
+            color: #E2E8F0;
+            overflow-x: hidden;
+        }
+
+        .carbon-bg {
+            background-color: #0E0E13;
+            background-image: 
+                radial-gradient(#24242e 1px, transparent 0),
+                radial-gradient(#1a1a24 1px, #0A0A0D 0);
+            background-size: 16px 16px;
+            background-position: 0 0, 8px 8px;
+        }
+
+        .glass-panel {
+            background: rgba(18, 18, 23, 0.78);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #FFFBEB 0%, #F59E0B 50%, #B45309 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .silver-gradient-text {
+            background: linear-gradient(180deg, #FFFFFF 0%, #94A3B8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-glow {
+            background: radial-gradient(circle at 50% 35%, rgba(245, 158, 11, 0.16) 0%, rgba(10, 10, 13, 0) 68%);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A0A0D;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #272732;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #F59E0B;
+        }
+
+        /* Timeline chizig'i */
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 20px;
+            width: 2px;
+            background: linear-gradient(180deg, rgba(245,158,11,0.1) 0%, #F59E0B 50%, rgba(245,158,11,0.1) 100%);
+        }
+        @media (min-width: 768px) {
+            .timeline-line::before {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-amberGold selection:text-obsidian">
+
+    <!-- Navigatsiya Paneli -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-panel border-b border-white/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Logo va Ghost Emblem -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-amber-700 p-[1px] shadow-lg shadow-amber-500/20 group-hover:scale-105 transition-transform">
+                        <div class="w-full h-full bg-obsidian rounded-xl flex items-center justify-center">
+                            <!-- Koenigsegg Shield SVG -->
+                            <svg class="w-6 h-6 text-amberGold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"/>
+                                <path d="M12 6v12M8 9l8 6M16 9l-8 6" stroke-opacity="0.7"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-lg sm:text-xl tracking-wider text-white block leading-none">KOENIGSEGG</span>
+                        <span class="text-[10px] tracking-[0.25em] text-amberGold uppercase font-semibold">Ängelholm • Sweden</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menyu -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+                    <a href="#falsafa" class="hover:text-amberGold transition-colors">Falsafa & Ghost</a>
+                    <a href="#xronologiya" class="hover:text-amberGold transition-colors">Tarix (1994–2026)</a>
+                    <a href="#modellar" class="hover:text-amberGold transition-colors">Afsonaviy Modellar</a>
+                    <a href="#texnologiyalar" class="hover:text-amberGold transition-colors">Innovatsiyalar</a>
+                    <a href="#taqqoslash" class="hover:text-amberGold transition-colors">Tezlik Evolyutsiyasi</a>
+                    <a href="#rekordlar" class="hover:text-amberGold transition-colors">Rekordlar</a>
+                </nav>
+
+                <!-- Mobil Menyu Tugmasi -->
+                <div class="flex items-center gap-3">
+                    <a href="#xronologiya" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-amberGold/10 border border-amberGold/30 text-amberGold hover:bg-amberGold hover:text-obsidian font-semibold text-xs uppercase tracking-wider transition-all">
+                        <span>0 dan 100 gacha</span>
+                        <i class="fa-solid fa-bolt"></i>
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Menyuni ochish" class="lg:hidden p-2.5 rounded-xl bg-white/5 border border-white/10 text-slate-200 hover:text-amberGold">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobil Menyu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-carbon/95 backdrop-blur-xl border-b border-white/10 px-4 pt-3 pb-6 space-y-2">
+            <a href="#falsafa" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-white/5 text-slate-200 font-medium">Asoschi va Ghost Falsafasi</a>
+            <a href="#xronologiya" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-white/5 text-slate-200 font-medium">Tarixiy Xronologiya (1994–Hozir)</a>
+            <a href="#modellar" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-white/5 text-slate-200 font-medium">Afsonaviy Modellar Katalogi</a>
+            <a href="#texnologiyalar" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-white/5 text-slate-200 font-medium">Texnologik Inqiloblar</a>
+            <a href="#taqqoslash" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-white/5 text-slate-200 font-medium">Tezlik va Quvvat Grafiklari</a>
+            <a href="#rekordlar" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-white/5 text-slate-200 font-medium">Ginnes Rekordlari</a>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden carbon-bg">
+        <div class="absolute inset-0 hero-glow pointer-events-none"></div>
+        
+        <!-- Dekorativ texnik chizmalar fonda -->
+        <div class="absolute top-1/4 -right-24 w-96 h-96 rounded-full border border-amberGold/10 pointer-events-none animate-pulse-slow"></div>
+        <div class="absolute bottom-10 -left-24 w-80 h-80 rounded-full border border-white/5 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+                <!-- Chap ustun: Matn va Kirish -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-amberGold/10 border border-amberGold/30 text-amberGold text-xs font-display tracking-widest uppercase">
+                        <span class="w-2 h-2 rounded-full bg-amberGold animate-ping"></span>
+                        <span>1994-yildan bugungi kungacha to'liq ensiklopediya</span>
+                    </div>
+
+                    <h1 class="font-display font-black text-4xl sm:text-5xl lg:text-6xl xl:text-7xl leading-[1.08] tracking-tight">
+                        <span class="silver-gradient-text block">KOENIGSEGG:</span>
+                        <span class="gold-gradient-text block mt-1">0 DAN 100 GACHA TARIX</span>
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+                        1994-yilda atigi <strong>22 yoshli Kristian fon Kyonigsegg</strong> hech qanday avtomobilsozlik tajribasi yoki yirik sarmoyasiz dunyodagi eng mukammal superkarni yaratishga qaror qildi. Bu — fizika qonunlarini qayta yozgan, ilk bor <span class="text-amberGold font-semibold">"Megacar"</span> tushunchasini olib kirgan va 530+ km/soat tezlikni zabt etishga bel bog'lagan Shvetsiya muhandislik mo'jizasining to'liq solnomasi.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#xronologiya" class="px-7 py-4 rounded-2xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-obsidian font-display font-bold text-sm tracking-wider uppercase shadow-xl shadow-amber-500/25 transition-all transform hover:-translate-y-0.5 flex items-center gap-3">
+                            <span>Tarixni kashf etish</span>
+                            <i class="fa-solid fa-arrow-down"></i>
+                        </a>
+                        <a href="#modellar" class="px-7 py-4 rounded-2xl glass-panel hover:border-amberGold/50 text-white font-display font-semibold text-sm tracking-wider uppercase transition-all flex items-center gap-3">
+                            <i class="fa-solid fa-gauge-high text-amberGold"></i>
+                            <span>Giperkarlar Katalogi</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- O'ng ustun: Interaktiv Dinamik Giperkar Telemetriyasi & Siluet -->
+                <div class="lg:col-span-5">
+                    <div class="glass-panel rounded-3xl p-6 sm:p-8 border border-amberGold/20 shadow-2xl relative overflow-hidden animate-float">
+                        <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-5">
+                            <div>
+                                <span class="text-[11px] font-display uppercase tracking-widest text-amberGold">Aerodinamik Profil</span>
+                                <h3 class="font-display font-bold text-white text-lg">JESKO ABSOLUT • 0.278 Cd</h3>
+                            </div>
+                            <span class="px-3 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-mono">
+                                ACTIVE AERO
+                            </span>
+                        </div>
+
+                        <!-- Maxsus SVG Giperkar chizmasi -->
+                        <div class="relative py-4">
+                            <svg viewBox="0 0 600 220" class="w-full h-auto drop-shadow-[0_0_20px_rgba(245,158,11,0.25)]">
+                                <defs>
+                                    <linearGradient id="carBodyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#334155"/>
+                                        <stop offset="50%" stop-color="#F8FAFC"/>
+                                        <stop offset="100%" stop-color="#F59E0B"/>
+                                    </linearGradient>
+                                    <linearGradient id="windLine" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
+                                        <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.8"/>
+                                        <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Aerodinamik havo oqimi chiziqlari -->
+                                <path d="M 30 130 Q 180 45, 360 65 T 580 55" fill="none" stroke="url(#windLine)" stroke-width="2" stroke-dasharray="6 4"/>
+                                <path d="M 10 150 Q 170 65, 350 85 T 570 80" fill="none" stroke="url(#windLine)" stroke-width="1.5"/>
+                                
+                                <!-- Giperkar silueti -->
+                                <path d="M 55 155 C 65 135, 115 122, 165 112 C 215 82, 275 72, 345 78 C 405 84, 465 102, 525 110 L 548 92 L 555 115 C 562 125, 560 148, 545 155 L 495 155 C 495 125, 445 125, 445 155 L 185 155 C 185 125, 135 125, 135 155 Z" 
+                                      fill="#16161D" stroke="url(#carBodyGrad)" stroke-width="2.5"/>
+                                <!-- Old oyna / Kokpit -->
+                                <path d="M 205 108 C 245 84, 295 80, 345 86 L 325 110 L 205 108 Z" fill="#F59E0B" fill-opacity="0.2" stroke="#F59E0B" stroke-width="1.2"/>
+                                <!-- Yon havo kirish tirqishi -->
+                                <path d="M 335 118 L 415 112 L 405 142 L 325 142 Z" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+                                <!-- Old g'ildirak -->
+                                <circle cx="160" cy="155" r="28" fill="#0A0A0D" stroke="#F59E0B" stroke-width="2.5"/>
+                                <circle cx="160" cy="155" r="16" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4 3"/>
+                                <!-- Orqa g'ildirak -->
+                                <circle cx="470" cy="155" r="30" fill="#0A0A0D" stroke="#F59E0B" stroke-width="2.5"/>
+                                <circle cx="470" cy="155" r="18" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4 3"/>
+                                <!-- Asfalt chizig'i -->
+                                <line x1="20" y1="186" x2="580" y2="186" stroke="#334155" stroke-width="2"/>
+                            </svg>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 pt-2 border-t border-white/10 text-center">
+                            <div class="p-2.5 rounded-xl bg-white/[0.03]">
+                                <div class="text-xs text-slate-400">0–100 km/s</div>
+                                <div class="font-display font-bold text-amberGold text-base sm:text-lg">2.5 sek</div>
+                            </div>
+                            <div class="p-2.5 rounded-xl bg-white/[0.03]">
+                                <div class="text-xs text-slate-400">Quvvat (E85)</div>
+                                <div class="font-display font-bold text-white text-base sm:text-lg">1,600 HP</div>
+                            </div>
+                            <div class="p-2.5 rounded-xl bg-white/[0.03]">
+                                <div class="text-xs text-slate-400">Vazn</div>
+                                <div class="font-display font-bold text-white text-base sm:text-lg">1,320 kg</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Stats Bar -->
+            <div class="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                <div class="glass-panel rounded-2xl p-5 sm:p-6 border-l-4 border-l-amberGold hover:bg-white/[0.04] transition-all">
+                    <div class="text-slate-400 text-xs uppercase tracking-wider font-semibold">Tashkil topgan yil</div>
+                    <div class="font-display font-black text-2xl sm:text-3xl text-white mt-1">1994-yil</div>
+                    <div class="text-xs text-amberGold mt-1">12-avgust, Shvetsiya</div>
+                </div>
+                <div class="glass-panel rounded-2xl p-5 sm:p-6 border-l-4 border-l-amberGold hover:bg-white/[0.04] transition-all">
+                    <div class="text-slate-400 text-xs uppercase tracking-wider font-semibold">Nazariy Maksimal Tezlik</div>
+                    <div class="font-display font-black text-2xl sm:text-3xl text-white mt-1">531+ km/s</div>
+                    <div class="text-xs text-amberGold mt-1">Jesko Absolut simulyatsiyasi</div>
+                </div>
+                <div class="glass-panel rounded-2xl p-5 sm:p-6 border-l-4 border-l-amberGold hover:bg-white/[0.04] transition-all">
+                    <div class="text-slate-400 text-xs uppercase tracking-wider font-semibold">Maksimal Dvigatel Quvvati</div>
+                    <div class="font-display font-black text-2xl sm:text-3xl text-white mt-1">2,300 HP</div>
+                    <div class="text-xs text-amberGold mt-1">Gemera HV8 + Dark Matter</div>
+                </div>
+                <div class="glass-panel rounded-2xl p-5 sm:p-6 border-l-4 border-l-amberGold hover:bg-white/[0.04] transition-all">
+                    <div class="text-slate-400 text-xs uppercase tracking-wider font-semibold">Muhandislik Mustaqilligi</div>
+                    <div class="font-display font-black text-2xl sm:text-3xl text-white mt-1">100% In-House</div>
+                    <div class="text-xs text-amberGold mt-1">Shvetsiya innovatsiyalari</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. ASOSCHI VA FALSAFA (CHRISTIAN VON KOENIGSEGG & GHOST SQUADRON) -->
+    <section id="falsafa" class="py-20 sm:py-28 relative border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-amberGold font-display text-xs tracking-[0.25em] uppercase font-bold">Asoschi va Ruhiyat</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white mt-3">
+                    22 Yoshli Vizioner va <span class="gold-gradient-text">"Ghost Squadron"</span> Afsonasi
+                </h2>
+                <p class="text-slate-400 mt-4 text-base sm:text-lg">
+                    Koenigsegg shunchaki avtomobil zavodi emas — bu "imkonsiz" so'zini lug'atidan o'chirib tashlagan muhandislar laboratoriyasidir.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Karta 1: Kristianning hikoyasi -->
+                <div class="glass-panel rounded-3xl p-7 sm:p-8 flex flex-col justify-between hover:border-amberGold/40 transition-all">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-amberGold/15 text-amberGold flex items-center justify-center text-xl mb-6">
+                            <i class="fa-solid fa-crown"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white mb-3">Bolalikdagi Multfilm Orzusi</h3>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                            5 yoshida Kristian Norvegiyaning <em>"Pinchcliffe Grand Prix"</em> qo'g'irchoq filmini tomosha qiladi. Filmda velosiped ustasi o'z qo'li bilan poyga mashinasi yasab, barcha gigantlarni mag'lub etadi. Shu lahza Kristianning hayot yo'lini belgilab berdi. 1994-yilda 22 yoshida u "Koenigsegg Automotive AB" kompaniyasiga asos soldi.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
+                        <span>Stokgolmdan Ängelholmgacha</span>
+                        <span class="text-amberGold font-semibold">1994-yil 12-avgust</span>
+                    </div>
+                </div>
+
+                <!-- Karta 2: Ghost Squadron -->
+                <div class="glass-panel rounded-3xl p-7 sm:p-8 border border-amberGold/30 bg-gradient-to-b from-amberGold/[0.06] to-transparent flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-12 h-12 rounded-2xl bg-amberGold text-obsidian flex items-center justify-center text-xl shadow-lg shadow-amberGold/30">
+                                <i class="fa-solid fa-ghost"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-white/10 text-[11px] font-display tracking-wider text-amberGold">JOHANSSON SQUADRON</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white mb-3">"Arvohlar Eskadrilyasi" Ramzi</h3>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                            2003-yilda zavod yong'indan so'ng Shvetsiya Harbiy-havo kuchlarining Ängelholmdagi sobiq <strong>1-sonli qiruvchi aviatsiya eskadrilyasi (Johan Röd)</strong> angariga ko'chib o'tdi. Ularning shiori <em>"The Show Must Go On"</em> va ramzi — arvoh edi. Ushbu uchuvchilarga hurmat sifatida har bir Koenigsegg orqa oynasiga <strong>Arvoh emblemasi</strong> tushiriladi.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
+                        <span>Avvalgi Saab Viggen angari</span>
+                        <span class="text-amberGold font-semibold">Sinov uchish yo'lagi bilan</span>
+                    </div>
+                </div>
+
+                <!-- Karta 3: Muhandislik Falsafasi -->
+                <div class="glass-panel rounded-3xl p-7 sm:p-8 flex flex-col justify-between hover:border-amberGold/40 transition-all">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-amberGold/15 text-amberGold flex items-center justify-center text-xl mb-6">
+                            <i class="fa-solid fa-atom"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white mb-3">Noldan Ixtiro Qilish Falsafasi</h3>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                            Boshqa giperkar brendlari tayyor uzatmalar qutisi yoki boshqa zavod dvigatellaridan foydalansa, Koenigsegg deyarli hamma narsani o'zi ixtiro qiladi: <strong>Dihedral Synchro-Helix</strong> eshiklaridan tortib, kamvalsiz <strong>Freevalve</strong> dvigateli, 9 pog'onali <strong>LST</strong> va ichi bo'sh karbon g'ildiraklargacha.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
+                        <span>Patentlangan texnologiyalar</span>
+                        <span class="text-amberGold font-semibold">40+ Jahon Innovatsiyasi</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. INTERAKTIV TARIXIY XRONOLOGIYA (1994 – BUGUNGI KUN) -->
+    <section id="xronologiya" class="py-20 sm:py-28 carbon-bg border-t border-white/5 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+                <div>
+                    <span class="text-amberGold font-display text-xs tracking-[0.25em] uppercase font-bold">Xronologik Yo'l</span>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white mt-2">
+                        0 dan 100 gacha: <span class="gold-gradient-text">32 Yillik Evolyutsiya</span>
+                    </h2>
+                </div>
+                
+                <!-- Davrlar bo'yicha filtr -->
+                <div class="flex flex-wrap gap-2" id="timeline-filters">
+                    <button data-era="all" class="era-btn active px-4 py-2 rounded-xl text-xs font-display font-semibold uppercase tracking-wider bg-amberGold text-obsidian transition-all">
+                        Barchasi (12)
+                    </button>
+                    <button data-era="foundation" class="era-btn px-4 py-2 rounded-xl text-xs font-display font-semibold uppercase tracking-wider bg-white/5 text-slate-300 hover:bg-white/10 transition-all">
+                        1994–2006 (Asos)
+                    </button>
+                    <button data-era="hyper" class="era-btn px-4 py-2 rounded-xl text-xs font-display font-semibold uppercase tracking-wider bg-white/5 text-slate-300 hover:bg-white/10 transition-all">
+                        2010–2017 (Megacar)
+                    </button>
+                    <button data-era="modern" class="era-btn px-4 py-2 rounded-xl text-xs font-display font-semibold uppercase tracking-wider bg-white/5 text-slate-300 hover:bg-white/10 transition-all">
+                        2019–Hozir (Kelajak)
+                    </button>
+                </div>
+            </div>
+
+            <!-- Timeline Container -->
+            <div id="timeline-container" class="relative timeline-line space-y-10 sm:space-y-14 py-4">
+                <!-- JavaScript orqali dinamik to'ldiriladi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. AFSONAVIY MODELLAR KATALOGI -->
+    <section id="modellar" class="py-20 sm:py-28 border-t border-white/5 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-amberGold font-display text-xs tracking-[0.25em] uppercase font-bold">Muhandislik Durdonalari</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white mt-3">
+                    Afsonaviy <span class="gold-gradient-text">Modellar Katalogi</span>
+                </h2>
+                <p class="text-slate-400 mt-3 text-base">
+                    Har bir modelning texnik ko'rsatkichlarini o'rganing va batafsil ma'lumot oynasini oching.
+                </p>
+            </div>
+
+            <!-- Kategoriya filtrlari -->
+            <div class="flex flex-wrap justify-center gap-2.5 mb-12" id="model-filters">
+                <button data-filter="all" class="model-filter-btn active px-5 py-2.5 rounded-xl text-xs font-display font-bold uppercase tracking-wider bg-amberGold text-obsidian shadow-lg shadow-amberGold/20 transition-all">
+                    Barcha Modellar
+                </button>
+                <button data-filter="record" class="model-filter-btn px-5 py-2.5 rounded-xl text-xs font-display font-bold uppercase tracking-wider glass-panel text-slate-300 hover:text-amberGold transition-all">
+                    Jahon Rekordchilari
+                </button>
+                <button data-filter="megacar" class="model-filter-btn px-5 py-2.5 rounded-xl text-xs font-display font-bold uppercase tracking-wider glass-panel text-slate-300 hover:text-amberGold transition-all">
+                    Megacarlar (1360+ HP)
+                </button>
+                <button data-filter="innovative" class="model-filter-btn px-5 py-2.5 rounded-xl text-xs font-display font-bold uppercase tracking-wider glass-panel text-slate-300 hover:text-amberGold transition-all">
+                    Texnologik Inqiloblar
+                </button>
+            </div>
+
+            <!-- Modellar Gridi -->
+            <div id="models-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- JavaScript orqali dinamik generatsiya qilinadi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. TEXNOLOGIK INQILOBLAR (ENGINEERING INNOVATIONS) -->
+    <section id="texnologiyalar" class="py-20 sm:py-28 carbon-bg border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-14">
+                <span class="text-amberGold font-display text-xs tracking-[0.25em] uppercase font-bold">Patentlangan Ixtirolar</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white mt-3">
+                    Avtosanoatni O'zgartirgan <span class="gold-gradient-text">5 Texnologiya</span>
+                </h2>
+                <p class="text-slate-400 mt-3 text-base">
+                    Koenigsegg muhandislari tomonidan yaratilgan va boshqa hech bir seriyali avtomobilda uchramaydigan noyob yechimlar.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                <!-- Chap taraf: Tab tugmalari -->
+                <div class="lg:col-span-5 space-y-3" id="tech-tabs">
+                    <!-- JS orqali yaratiladi -->
+                </div>
+
+                <!-- O'ng taraf: Tanlangan texnologiya tafsiloti -->
+                <div class="lg:col-span-7">
+                    <div id="tech-detail-panel" class="glass-panel rounded-3xl p-7 sm:p-10 border border-amberGold/25 min-h-[380px] flex flex-col justify-between transition-all">
+                        <!-- JS orqali dinamik yangilanadi -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. TEZLIK VA QUVVAT EVOLYUTSIYASI (INTERAKTIV GRAFIK) -->
+    <section id="taqqoslash" class="py-20 sm:py-28 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div>
+                    <span class="text-amberGold font-display text-xs tracking-[0.25em] uppercase font-bold">Analitika va Raqamlar</span>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white mt-2">
+                        Quvvat va Tezlik <span class="gold-gradient-text">Evolyutsiyasi</span>
+                    </h2>
+                    <p class="text-slate-400 mt-2 text-sm sm:text-base">
+                        2002-yildagi ilk CC8S (655 ot kuchi) dan 2024-yilgi Gemera V8 (2300 ot kuchi) gacha o'sish dinamikasi.
+                    </p>
+                </div>
+
+                <!-- Grafik rejimi almashtirgich -->
+                <div class="inline-flex p-1.5 rounded-2xl glass-panel border border-white/10 self-start">
+                    <button id="chart-hp-btn" class="px-5 py-2.5 rounded-xl font-display text-xs font-bold uppercase tracking-wider bg-amberGold text-obsidian transition-all">
+                        Ot Kuchi (HP)
+                    </button>
+                    <button id="chart-speed-btn" class="px-5 py-2.5 rounded-xl font-display text-xs font-bold uppercase tracking-wider text-slate-300 hover:text-white transition-all">
+                        Maks. Tezlik (km/s)
+                    </button>
+                </div>
+            </div>
+
+            <!-- Interaktiv Bar Chart -->
+            <div class="glass-panel rounded-3xl p-6 sm:p-10 border border-white/10">
+                <div class="flex items-center justify-between mb-6 pb-4 border-b border-white/10">
+                    <div>
+                        <h3 id="chart-title" class="font-display font-bold text-lg sm:text-xl text-white">Dvigatel Quvvati Taqqoslanishi (Ot kuchi — HP)</h3>
+                        <p id="chart-subtitle" class="text-xs text-slate-400 mt-1">E85 bioyoqilg'i va gibrid tizim maksimal ko'rsatkichlari asosida</p>
+                    </div>
+                    <div class="hidden sm:flex items-center gap-2 text-xs text-amberGold font-mono">
+                        <span class="w-3 h-3 rounded-sm bg-amberGold inline-block"></span>
+                        <span>KOENIGSEGG TELEMETRY</span>
+                    </div>
+                </div>
+
+                <div id="comparison-chart" class="space-y-5">
+                    <!-- JavaScript orqali chiziladi -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. QIZIQARLI FAKTLAR VA GINNES REKORDLARI -->
+    <section id="rekordlar" class="py-20 sm:py-28 carbon-bg border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-amberGold font-display text-xs tracking-[0.25em] uppercase font-bold">Jahon Rekordlari va Faktlar</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white mt-3">
+                    Ginnes Kitobi va <span class="gold-gradient-text">Noyob Faktlar</span>
+                </h2>
+            </div>
+
+            <!-- Rekord kartalari -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-14">
+                <div class="glass-panel rounded-3xl p-6 border border-amberGold/30 relative overflow-hidden">
+                    <div class="text-amberGold font-display text-xs uppercase tracking-widest mb-2">2024 Rekordi</div>
+                    <div class="font-display font-black text-3xl text-white mb-2">27.83 sek</div>
+                    <h4 class="font-bold text-white text-base mb-2">0 – 400 – 0 km/soat</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Koenigsegg Jesko Absolut nol tezlikdan 400 km/soatgacha chiqib, yana to'liq to'xtash uchun atigi 27.83 soniya sarflab jahon rekordini o'rnatdi.
+                    </p>
+                </div>
+
+                <div class="glass-panel rounded-3xl p-6 border border-white/10 hover:border-amberGold/30 transition-all">
+                    <div class="text-amberGold font-display text-xs uppercase tracking-widest mb-2">2017 Rekordi</div>
+                    <div class="font-display font-black text-3xl text-white mb-2">447.19 km/s</div>
+                    <h4 class="font-bold text-white text-base mb-2">Eng Tez Seriyali Avto</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Nevada shtatining yopiq shossesida Agera RS ikki yo'nalishda o'rtacha 447.19 km/soat (maksimal 457.94 km/soat) tezlikka erishdi.
+                    </p>
+                </div>
+
+                <div class="glass-panel rounded-3xl p-6 border border-white/10 hover:border-amberGold/30 transition-all">
+                    <div class="text-amberGold font-display text-xs uppercase tracking-widest mb-2">2014 Inqilobi</div>
+                    <div class="font-display font-black text-3xl text-white mb-2">1 : 1 Nisbat</div>
+                    <h4 class="font-bold text-white text-base mb-2">Dunyodagi Ilk Megacar</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Koenigsegg One:1 — 1360 kg og'irlik va 1360 ot kuchiga (1 Megavatt) ega bo'lgan tarixdagi birinchi seriyali avtomobil.
+                    </p>
+                </div>
+
+                <div class="glass-panel rounded-3xl p-6 border border-white/10 hover:border-amberGold/30 transition-all">
+                    <div class="text-amberGold font-display text-xs uppercase tracking-widest mb-2">Ekologiya & Qiziq Fakt</div>
+                    <div class="font-display font-black text-3xl text-white mb-2">Vulqon Yoqilg'isi</div>
+                    <h4 class="font-bold text-white text-base mb-2">CO2-neytral "Vulcanol"</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Koenigsegg avtomobillari Islandiyadagi yarim faol vulqonlardan olinadigan CO2 gazidan tayyorlangan metanol yoqilg'isida yura oladi.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Qo'shimcha qiziqarli faktlar akkordeoni -->
+            <div class="glass-panel rounded-3xl p-6 sm:p-8 border border-white/10">
+                <h3 class="font-display font-bold text-xl text-white mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-lightbulb text-amberGold"></i>
+                    <span>Ko'pchilik bilmaydigan 4 ta qiziqarli fakt</span>
+                </h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/5">
+                        <h4 class="font-bold text-amberGold text-sm mb-1.5">1. "Jesko" nomi kimga atalgan?</h4>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            2019-yilda taqdim etilgan giperkar Kristianning otasi — <strong>Yesko fon Kyonigsegg</strong> sharafiga nomlangan. Kristian otasiga 80 yoshli yubileyida kutilmagan sovg'a sifatida bu nomni Jeneva avtosalonida e'lon qilgan.
+                        </p>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/5">
+                        <h4 class="font-bold text-amberGold text-sm mb-1.5">2. Telefon dasturidan boshlangan karera</h4>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Koenigseggni ochishdan oldin yosh Kristian Shvetsiyada muzlatilgan tovuq go'shti va plastik paketlar savdosi, shuningdek, kompyuter chiplari eksporti bilan shug'ullanib, ilk prototip uchun sarmoya to'plagan.
+                        </p>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/5">
+                        <h4 class="font-bold text-amberGold text-sm mb-1.5">3. "Autoskin" — barcha eshiklar masofadan ochiladi</h4>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Regera modelidan boshlab Koenigsegg dunyoda birinchi bo'lib avtomobilning barcha eshiklari, old va orqa kapotlarini kalit tugmasi orqali gidravlik tarzda to'liq ochib-yopadigan <em>Autoskin</em> tizimini joriy qildi.
+                        </p>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/5">
+                        <h4 class="font-bold text-amberGold text-sm mb-1.5">4. Dunyodagi eng yengil 3 silindrli dvigatel</h4>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Gemera uchun yaratilgan 2.0 litrli <em>Tiny Friendly Giant (TFG)</em> dvigateli atigi 70 kg og'irlikka ega bo'lib, 600 ot kuchi ishlab chiqaradi — bu bitta silindrga 200 ot kuchi to'g'ri keladi deganidir!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-white/10 py-12 bg-obsidian">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-amberGold/10 border border-amberGold/30 flex items-center justify-center text-amberGold">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-white tracking-wider">KOENIGSEGG TARIXI</span>
+                        <p class="text-xs text-slate-400">O'zbek tilidagi interaktiv avtomobil ensiklopediyasi</p>
+                    </div>
+                </div>
+
+                <div class="text-center md:text-right text-xs text-slate-500">
+                    <p>"The Show Must Go On" — Ängelholm, Sweden (1994 – 2026)</p>
+                    <p class="mt-1">Barcha texnik ma'lumotlar Koenigsegg Automotive AB rasmiy arxivlari asosida tayyorlangan.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODEL BATAFSIL MA'LUMOT MODALI -->
+    <div id="car-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-md">
+        <div class="glass-panel rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto border border-amberGold/30 shadow-2xl p-6 sm:p-8 relative">
+            <button id="close-modal-btn" aria-label="Yopish" class="absolute top-5 right-5 w-10 h-10 rounded-xl bg-white/10 hover:bg-amberGold hover:text-obsidian text-white flex items-center justify-center transition-all">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <div id="modal-content">
+                <!-- JS orqali to'ldiriladi -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ==========================================
+        // 1. MA'LUMOTLAR BAZASI (O'ZBEK TILIDA)
+        // ==========================================
+
+        const timelineData = [
+            {
+                year: "1994",
+                era: "foundation",
+                title: "Kompaniya Tashkil Topishi",
+                subtitle: "22 yoshli Kristianning jasur qarori",
+                description: "1994-yil 12-avgustda Kristian fon Kyonigsegg Shvetsiyada 'Koenigsegg Automotive AB' kompaniyasiga asos soldi. Uning maqsadi o'sha davrning eng kuchli superkarlari — McLaren F1 va Ferrari F40 dan ustun turadigan avtomobil yaratish edi.",
+                badge: "Boshlanish nuqtasi"
+            },
+            {
+                year: "1996",
+                era: "foundation",
+                title: "Koenigsegg CC Prototipi",
+                subtitle: "Ilk sinovlar va Rikard Rydell taassurotlari",
+                description: "Ikki yillik tinimsiz mehnatdan so'ng ilk 'Competition Coupe' (CC) prototipi tayyor bo'ldi. Uni Shvetsiyaning mashhur poygachisi Rikard Rydell sinovdan o'tkazib, mashinaning shassisi va boshqaruviga yuqori baho berdi.",
+                badge: "Ilk Prototip"
+            },
+            {
+                year: "2002",
+                era: "foundation",
+                title: "Koenigsegg CC8S",
+                subtitle: "Birinchi seriyali model va Ginnes rekordi",
+                description: "Jeneva avtosalonida ilk seriyali CC8S namoyish etildi. 655 ot kuchiga ega V8 dvigateli bilan u 'Dunyodagi eng kuchli seriyali avtomobil dvigateli' sifatida Ginnes rekordlar kitobiga kirdi. Atigi 6 dona ishlab chiqarilgan.",
+                badge: "Ginnes Rekordi"
+            },
+            {
+                year: "2004",
+                era: "foundation",
+                title: "Koenigsegg CCR",
+                subtitle: "McLaren F1 rekordining qulashi",
+                description: "806 ot kuchiga ega CCR Italiyadagi Nardò trassasida 387.87 km/soat tezlikka erishib, McLaren F1 ning 7 yillik jahon rekordini yangiladi va dunyodagi eng tez seriyali avtomobilga aylandi.",
+                badge: "388 km/soat"
+            },
+            {
+                year: "2006",
+                era: "foundation",
+                title: "Koenigsegg CCX",
+                subtitle: "100% o'z dvigateli va Top Gear rekordi",
+                description: "AQSH bozori standartlariga moslashtirilgan CCX Koenigseggning to'liq o'zi loyihalashtirgan alyuminiy V8 dvigateli (806 HP) bilan jihozlandi. Mashhur Top Gear trassasida Stig boshqaruvida mutlaq rekord o'rnatdi.",
+                badge: "O'z Dvigateli"
+            },
+            {
+                year: "2010",
+                era: "hyper",
+                title: "Koenigsegg Agera",
+                subtitle: "Top Gear 'Yil Giperkari' unvoni",
+                description: "Shved tilida 'Harakat qilish' ma'nosini anglatuvchi Agera 960 ot kuchi va uglerod-keramika tormozlari bilan giperkarlar olamida yangi standart o'rnatdi hamda 'Yil giperkari' mukofotini qo'lga kiritdi.",
+                badge: "Yil Giperkari"
+            },
+            {
+                year: "2014",
+                era: "hyper",
+                title: "Koenigsegg One:1",
+                subtitle: "Dunyodagi birinchi 'Megacar'",
+                description: "Avtomobilsozlik tarixida burilish nuqtasi: 1360 kg vazn va 1360 ot kuchi (1 Megavatt). Og'irlik va quvvat nisbati ideal 1:1 bo'lgan dunyodagi ilk seriyali avtomobil. Atigi 7 dona yaratilgan.",
+                badge: "1 Megavatt"
+            },
+            {
+                year: "2015",
+                era: "hyper",
+                title: "Koenigsegg Regera",
+                subtitle: "Uzatmalar qutisiz gibrid inqilobi",
+                description: "Regera an'anaviy uzatmalar qutisidan butunlay voz kechgan Koenigsegg Direct Drive (KDD) tizimi bilan taqdim etildi. 1500 ot kuchiga ega gibrid tizim 0 dan 400 km/soatgacha bir tekis, uzilishsiz tezlashadi.",
+                badge: "Direct Drive"
+            },
+            {
+                year: "2017",
+                era: "hyper",
+                title: "Agera RS Jahon Rekordi",
+                subtitle: "447.19 km/soat — Mutlaq tezlik qiroli",
+                description: "AQSHning Nevada shtatida Agera RS ikki yo'nalishda o'rtacha 447.19 km/soat (bir yo'nalishda 457.94 km/soat) tezlik qayd etib, bir kunda 5 ta jahon rekordini yangiladi.",
+                badge: "447.19 km/s"
+            },
+            {
+                year: "2019",
+                era: "modern",
+                title: "Jesko va Jesko Absolut",
+                subtitle: "1600 HP va 530+ km/soat maqsadi",
+                description: "9 pog'onali Light Speed Transmission (LST) bilan jihozlangan Jesko taqdim etildi. Uning kam qarshilikli 'Jesko Absolut' talqini kompaniya tarixidagi eng tez model bo'lish uchun yaratilgan.",
+                badge: "1600 Ot Kuchi"
+            },
+            {
+                year: "2020",
+                era: "modern",
+                title: "Koenigsegg Gemera",
+                subtitle: "Dunyodagi ilk 4 o'rinli 'Mega-GT'",
+                description: "To'rt nafar kattalar va ularning chamadonlari sig'adigan ilk giperkar. 2023-yilda yangilangan V8 va 'Dark Matter' elektr motori bilan quvvati 2300 ot kuchiga yetkazildi.",
+                badge: "4 O'rinli Mega-GT"
+            },
+            {
+                year: "2022–2026",
+                era: "modern",
+                title: "Koenigsegg CC850",
+                subtitle: "50 yoshli yubiley va ikki rejimli uzatma",
+                description: "Kristianning 50 yoshligi va CC8S ning 20 yilligiga bag'ishlangan CC850 inqilobiy Engage Shift System (ESS) bilan jihozlandi: haydovchi xohlasa 6 pog'onali mexanik, xohlasa 9 pog'onali avtomat rejimida hayday oladi.",
+                badge: "Mexanik + Avtomat"
+            }
+        ];
+
+        const modelsData = [
+            {
+                id: "cc8s",
+                name: "Koenigsegg CC8S",
+                year: "2002",
+                category: "record",
+                categoryLabel: "Ilk Seriyali • Rekordchi",
+                hp: 655,
+                zeroToHundred: "3.5 sek",
+                topSpeed: "390 km/s",
+                engine: "4.7L Supercharged V8",
+                weight: "1,175 kg",
+                production: "6 dona",
+                accent: "#94A3B8",
+                description: "Koenigsegg tarixini boshlab bergan ilk seriyali model. O'z davrida dunyodagi eng kuchli seriyali dvigatel sifatida Ginnes rekordlar kitobiga kiritilgan. Karbon-kevlar shassisi va yuqoriga ochiluvchi dihedral eshiklari bilan barchani hayratda qoldirgan.",
+                highlights: [
+                    "Ginnes rekordlar kitobiga kirgan 655 ot kuchli dvigatel",
+                    "Olinadigan qattiq tom (Targa uslubida yukxonaga sig'adi)",
+                    "Dihedral Synchro-Helix eshik mexanizmi"
+                ]
+            },
+            {
+                id: "ccr",
+                name: "Koenigsegg CCR",
+                year: "2004",
+                category: "record",
+                categoryLabel: "Tezlik Rekordchisi",
+                hp: 806,
+                zeroToHundred: "3.2 sek",
+                topSpeed: "388 km/s",
+                engine: "4.7L Twin-Supercharged V8",
+                weight: "1,180 kg",
+                production: "14 dona",
+                accent: "#F59E0B",
+                description: "CC8S ning yanada tajovuzkor va kuchaytirilgan versiyasi. 2005-yil fevral oyida Italiyaning Nardò aylanma trassasida 387.87 km/soat tezlikka chiqib, afsonaviy McLaren F1 ning uzoq yillik rekordini qulatgan.",
+                highlights: [
+                    "Ikki karra mexanik kompressorli 806 HP dvigatel",
+                    "Nardò trassasida rasmiy jahon tezlik rekordi",
+                    "Yaxshilangan old splitter va orqa diffuzor aerodinamikasi"
+                ]
+            },
+            {
+                id: "one1",
+                name: "Koenigsegg One:1",
+                year: "2014",
+                category: "megacar",
+                categoryLabel: "Dunyodagi Ilk Megacar",
+                hp: 1360,
+                zeroToHundred: "2.8 sek",
+                topSpeed: "440 km/s",
+                engine: "5.0L Twin-Turbo V8 (E85)",
+                weight: "1,360 kg",
+                production: "7 dona",
+                accent: "#EF4444",
+                description: "1 Megavatt (1360 ot kuchi) quvvat va 1360 kg vazn — ya'ni har bir kilogramm og'irlikka 1 ot kuchi to'g'ri keladigan tarixdagi ilk seriyali avtomobil. 3D-printerda bosilgan titan egzoz va o'zgaruvchan geometriyali turbinalar bilan jihozlangan.",
+                highlights: [
+                    "1:1 quvvat va vazn nisbati (1360 HP / 1360 kg)",
+                    "260 km/soat tezlikda 610 kg bosim kuchi (downforce)",
+                    "Suzuka va Spa-Francorchamps trassalarida rekordlar"
+                ]
+            },
+            {
+                id: "regera",
+                name: "Koenigsegg Regera",
+                year: "2015",
+                category: "innovative",
+                categoryLabel: "Uzatmalar Qutisiz Gibrid",
+                hp: 1500,
+                zeroToHundred: "2.8 sek",
+                topSpeed: "410 km/s",
+                engine: "5.0L V8 + 3 ta Elektr Motor",
+                weight: "1,590 kg",
+                production: "80 dona",
+                accent: "#10B981",
+                description: "Regera 'Hukmronlik qilish' degan ma'noni anglatadi. Unda an'anaviy uzatmalar qutisi umuman yo'q! Koenigsegg Direct Drive (KDD) tizimi tufayli dvigatel to'g'ridan-to'g'ri orqa o'qqa ulangan bo'lib, elektr motorlar past tezlikda ulkan tortish kuchini beradi.",
+                highlights: [
+                    "Koenigsegg Direct Drive (uzatmalar qutisiz texnologiya)",
+                    "Autoskin — barcha eshik va kapotlar avtomatik ochiladi",
+                    "0–400–0 km/soatni 28.81 soniyada bosib o'tgan"
+                ]
+            },
+            {
+                id: "agera-rs",
+                name: "Koenigsegg Agera RS",
+                year: "2015",
+                category: "record",
+                categoryLabel: "447.19 km/s Rekordchi",
+                hp: 1360,
+                zeroToHundred: "2.8 sek",
+                topSpeed: "447 km/s",
+                engine: "5.0L Twin-Turbo V8",
+                weight: "1,395 kg",
+                production: "27 dona",
+                accent: "#F59E0B",
+                description: "One:1 ning poyga texnologiyalari va Agera R ning kundalik qulayliklarini birlashtirgan mukammal giperkar. 2017-yilda Nevada shossesida 447.19 km/soat o'rtacha tezlik bilan jahon rekordini o'rnatgan.",
+                highlights: [
+                    "457.94 km/soat maksimal qayd etilgan tezlik",
+                    "Aircore bo'shliqli uglerod tolali g'ildiraklar",
+                    "Faol orqa antiqanot va Triplex osma tizimi"
+                ]
+            },
+            {
+                id: "jesko",
+                name: "Jesko & Jesko Absolut",
+                year: "2019",
+                category: "megacar",
+                categoryLabel: "530+ km/s Flagman",
+                hp: 1600,
+                zeroToHundred: "2.5 sek",
+                topSpeed: "531+ km/s",
+                engine: "5.0L Flat-Plane Crank V8",
+                weight: "1,320 kg",
+                production: "125 dona",
+                accent: "#F59E0B",
+                description: "Koenigseggning eng tezkor flagmani. 'Jesko Attack' trassa rekordlari uchun 1400 kg bosim kuchi yaratsa, 'Jesko Absolut' orqa qanotdan voz kechib, qiruvchi samolyot dumiga o'xshash stabilizatorlar bilan 531+ km/soat tezlikni ko'zlaydi.",
+                highlights: [
+                    "9 pog'onali Light Speed Transmission (LST) — 20 millisekundda almashadi",
+                    "Dunyodagi eng yengil V8 tirsakli vali (atigi 12.5 kg)",
+                    "2024-yilda 0-400-0 km/soat bo'yicha 27.83 sek jahon rekordi"
+                ]
+            },
+            {
+                id: "gemera",
+                name: "Koenigsegg Gemera",
+                year: "2020",
+                category: "innovative",
+                categoryLabel: "4 O'rinli Mega-GT",
+                hp: 2300,
+                zeroToHundred: "1.9 sek",
+                topSpeed: "400 km/s",
+                engine: "HV8 + Dark Matter E-Motor",
+                weight: "1,850 kg",
+                production: "300 dona",
+                accent: "#38BDF8",
+                description: "Butun oila bilan 400 km/soat tezlikda sayohat qilish imkonini beruvchi dunyodagi ilk 4 o'rinli Mega-GT. 8 ta stakan qo'ygich (isitiladigan va sovutiladigan), 4 ta chamadon joyi va 2300 ot kuchigacha yetuvchi gibrid quvvatga ega.",
+                highlights: [
+                    "800 ot kuchli 'Dark Matter' 6 fazali elektr motori",
+                    "To'liq g'ildirakdan tortish (AWD) va orqa g'ildiraklar burilishi",
+                    "O'rta ustunsiz ulkan dihedral eshiklar (4 kishi bemalol kiradi)"
+                ]
+            },
+            {
+                id: "cc850",
+                name: "Koenigsegg CC850",
+                year: "2022",
+                category: "innovative",
+                categoryLabel: "Yubiley • Mexanik + Avtomat",
+                hp: 1385,
+                zeroToHundred: "2.7 sek",
+                topSpeed: "430+ km/s",
+                engine: "5.0L Twin-Turbo V8",
+                weight: "1,385 kg",
+                production: "70 dona",
+                accent: "#EAB308",
+                description: "Kristianning 50 yoshligi sharafiga CC8S dizayniga zamonaviy ruh bag'ishlangan kolleksion model. Dunyoda yagona bo'lgan Engage Shift System (ESS) tufayli haqiqiy mufta (sцепление) pedalli mexanika va to'liq avtomat rejimi bir kuzovda birlashgan.",
+                highlights: [
+                    "Engage Shift System: 6 pog'onali mexanik va 9 pog'onali avtomat",
+                    "1:1 quvvat-vazn nisbati (1385 HP / 1385 kg)",
+                    "Afsonaviy telefon diski ko'rinishidagi g'ildirak disklari"
+                ]
+            }
+        ];
+
+        const innovationsData = [
+            {
+                id: "freevalve",
+                name: "Freevalve Texnologiyasi",
+                tag: "Kamvalsiz Dvigatel Inqilobi",
+                icon: "fa-microchip",
+                summary: "An'anaviy ichki yonuv dvigatellaridagi taqsimlash validan (raspredval) butunlay voz kechgan pnevmo-gidravlik klapan boshqaruvi.",
+                details: "100 yildan ortiq vaqt davomida dvigatel klapanlari mexanik val orqali ochilib-yopilgan. Koenigseggning shu'ba korxonasi Freevalve har bir klapanni kompyuter orqali alohida boshqarish imkonini yaratdi. Natijada dvigatel hajmi kichrayib, quvvati 45% ga oshdi va yoqilg'i sarfi keskin kamaydi.",
+                impact: "Gemera TFG dvigatelida 2.0 litrdan 600 ot kuchi olindi"
+            },
+            {
+                id: "lst",
+                name: "Light Speed Transmission (LST)",
+                tag: "Yorug'lik Tezligidagi Uzatma",
+                icon: "fa-bolt",
+                summary: "9 pog'onali ko'p muftali uzatmalar qutisi bo'lib, istalgan pog'onadan istalgan pog'onaga to'g'ridan-to'g'ri sakray oladi.",
+                details: "Oddiy ikki muftali (DCT) qutilar 7-pog'onadan 4-pog'onaga tushish uchun 6 va 5-pog'onalarni ketma-ket bosib o'tishi kerak. LST esa atigi 90 kg og'irlikda bo'lib, 'Ultimate Power On Demand' funksiyasi orqali 7-pog'onadan bir soniyaning mingdan yigirma ulushida (20 ms) to'g'ridan-to'g'ri 4-pog'onaga o'tadi.",
+                impact: "Jesko va CC850 modellarida qo'llaniladi"
+            },
+            {
+                id: "kdd",
+                name: "Koenigsegg Direct Drive (KDD)",
+                tag: "Uzatmalar Qutisiz Gibrid Tizim",
+                icon: "fa-infinity",
+                summary: "An'anaviy uzatmalar qutisini butunlay olib tashlab, energiya yo'qotilishini 50% ga kamaytirgan tizim.",
+                details: "Regera uchun maxsus yaratilgan KDD tizimida V8 dvigateli gidravlik mufta (HydraCoup) orqali to'g'ridan-to'g'ri orqa differensialga ulangan. Past tezlikda 3 ta kuchli elektr motor avtomobilni chaqmoq tezligida oldinga otadi, 50 km/soatdan so'ng esa V8 dvigatel to'liq kuch bilan ulanadi.",
+                impact: "Uzatma almashishidagi barcha uzilishlar yo'qotilgan"
+            },
+            {
+                id: "ess",
+                name: "Engage Shift System (ESS)",
+                tag: "Mexanik va Avtomat Birgalikda",
+                icon: "fa-gears",
+                summary: "Dunyodagi birinchi simli (shift-by-wire) haqiqiy mexanik va avtomat uzatmalar qutisi gibridi.",
+                details: "CC850 da haydovchi chap oyog'i bilan haqiqiy mufta (sцепление) pedalini bosib, yog'och uchli richag yordamida 6 pog'onali mexanikada haydashi mumkin. Agar dvigatel o'chib qolsa, muftani qayta bosish bilan u darhol o't oladi. Richagni o'ngga sursangiz esa u 9 pog'onali to'liq avtomatga aylanadi.",
+                impact: "Muhandislik san'atining eng yuqori cho'qqisi"
+            },
+            {
+                id: "aircore",
+                name: "Aircore Karbon G'ildiraklar",
+                tag: "Ichi Bo'sh Uglerod Tolali Disklar",
+                icon: "fa-circle-notch",
+                summary: "Avtoklavda yagona yaxlit bo'lak sifatida pishiriladigan, ichi bo'sh (havo bilan to'lgan) uglerod tolali g'ildiraklar.",
+                details: "G'ildirakdagi har 1 kg yengillik kuzovdagi 4-5 kg yengillikka teng (aylanuvchi massa qonuni). Koenigsegg Aircore g'ildiraklari xuddi shu o'lchamdagi alyuminiy disklardan 40% yengilroq — bitta g'ildirak atigi 5.9 kg tosh bosadi!",
+                impact: "Tezlanish, tormozlanish va boshqaruvni keskin yaxshilaydi"
+            }
+        ];
+
+        // ==========================================
+        // 2. TIMELINE RENDER VA FILTRLASH
+        // ==========================================
+        const timelineContainer = document.getElementById('timeline-container');
+        const eraButtons = document.querySelectorAll('.era-btn');
+
+        function renderTimeline(filterEra = 'all') {
+            const filtered = filterEra === 'all' 
+                ? timelineData 
+                : timelineData.filter(item => item.era === filterEra);
+
+            timelineContainer.innerHTML = filtered.map((item, index) => {
+                const isEven = index % 2 === 0;
+                return `
+                    <div class="relative flex flex-col md:flex-row items-start md:items-center ${isEven ? 'md:flex-row' : 'md:flex-row-reverse'} gap-6 md:gap-0 pl-12 md:pl-0 group">
+                        <!-- Markaziy nuqta -->
+                        <div class="absolute left-[11px] md:left-1/2 md:-translate-x-1/2 w-5 h-5 rounded-full bg-obsidian border-4 border-amberGold shadow-[0_0_15px_rgba(245,158,11,0.8)] z-10 group-hover:scale-125 transition-transform"></div>
+                        
+                        <!-- Kontent bloki -->
+                        <div class="w-full md:w-1/2 ${isEven ? 'md:pr-12 md:text-right' : 'md:pl-12 md:text-left'}">
+                            <div class="glass-panel rounded-3xl p-6 sm:p-7 border border-white/10 hover:border-amberGold/40 transition-all duration-300 shadow-xl">
+                                <div class="flex flex-wrap items-center gap-3 mb-3 ${isEven ? 'md:justify-end' : 'md:justify-start'}">
+                                    <span class="font-display font-black text-2xl sm:text-3xl text-amberGold">${item.year}</span>
+                                    <span class="px-3 py-1 rounded-full bg-amberGold/10 border border-amberGold/30 text-amberGold text-[11px] font-display uppercase tracking-wider">
+                                        ${item.badge}
+                                    </span>
+                                </div>
+                                <h3 class="font-display font-bold text-xl text-white mb-1">${item.title}</h3>
+                                <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-3">${item.subtitle}</p>
+                                <p class="text-slate-300 text-sm leading-relaxed">${item.description}</p>
+                            </div>
+                        </div>
+
+                        <!-- Bo'sh qarama-qarshi taraf -->
+                        <div class="hidden md:block md:w-1/2"></div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        eraButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                eraButtons.forEach(b => {
+                    b.classList.remove('bg-amberGold', 'text-obsidian');
+                    b.classList.add('bg-white/5', 'text-slate-300');
+                });
+                btn.classList.remove('bg-white/5', 'text-slate-300');
+                btn.classList.add('bg-amberGold', 'text-obsidian');
+                renderTimeline(btn.dataset.era);
+            });
+        });
+
+        // ==========================================
+        // 3. MODELLAR KATALOGI VA MODAL
+        // ==========================================
+        const modelsGrid = document.getElementById('models-grid');
+        const modelFilterBtns = document.querySelectorAll('.model-filter-btn');
+        const carModal = document.getElementById('car-modal');
+        const modalContent = document.getElementById('modal-content');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+
+        function renderModels(category = 'all') {
+            const list = category === 'all' 
+                ? modelsData 
+                : modelsData.filter(m => m.category === category);
+
+            modelsGrid.innerHTML = list.map(car => `
+                <div class="glass-panel rounded-3xl p-6 border border-white/10 hover:border-amberGold/50 transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] font-display text-amberGold uppercase tracking-wider">
+                                ${car.categoryLabel}
+                            </span>
+                            <span class="font-display font-bold text-slate-400 text-sm">${car.year}</span>
+                        </div>
+
+                        <!-- Stilize qilingan SVG siluet kartasi -->
+                        <div class="rounded-2xl bg-gradient-to-br from-white/[0.04] to-transparent border border-white/5 p-4 mb-5 relative overflow-hidden">
+                            <svg viewBox="0 0 320 100" class="w-full h-20">
+                                <path d="M 25 75 C 35 60, 65 52, 95 46 C 125 28, 165 24, 205 28 C 235 32, 265 44, 292 50 L 302 68 C 304 72, 300 75, 290 75 L 260 75 C 260 58, 232 58, 232 75 L 98 75 C 98 58, 70 58, 70 75 Z" 
+                                      fill="#121218" stroke="${car.accent}" stroke-width="2"/>
+                                <circle cx="84" cy="75" r="14" fill="#0A0A0D" stroke="${car.accent}" stroke-width="2"/>
+                                <circle cx="246" cy="75" r="15" fill="#0A0A0D" stroke="${car.accent}" stroke-width="2"/>
+                            </svg>
+                            <div class="flex justify-between items-center text-[10px] font-mono text-slate-400 mt-1">
+                                <span>${car.engine}</span>
+                                <span>${car.production}</span>
+                            </div>
+                        </div>
+
+                        <h3 class="font-display font-bold text-xl text-white group-hover:text-amberGold transition-colors mb-2">
+                            ${car.name}
+                        </h3>
+                        <p class="text-slate-400 text-xs sm:text-sm line-clamp-2 mb-5">
+                            ${car.description}
+                        </p>
+                    </div>
+
+                    <div>
+                        <div class="grid grid-cols-3 gap-2 py-3 border-y border-white/10 text-center mb-5">
+                            <div>
+                                <div class="text-[10px] text-slate-400 uppercase">Quvvat</div>
+                                <div class="font-display font-bold text-white text-sm">${car.hp} HP</div>
+                            </div>
+                            <div>
+                                <div class="text-[10px] text-slate-400 uppercase">0–100 km/s</div>
+                                <div class="font-display font-bold text-amberGold text-sm">${car.zeroToHundred}</div>
+                            </div>
+                            <div>
+                                <div class="text-[10px] text-slate-400 uppercase">Maks. Tezlik</div>
+                                <div class="font-display font-bold text-white text-sm">${car.topSpeed}</div>
+                            </div>
+                        </div>
+
+                        <button onclick="openCarModal('${car.id}')" class="w-full py-3 rounded-xl bg-white/5 hover:bg-amberGold hover:text-obsidian text-white font-display font-semibold text-xs uppercase tracking-wider border border-white/10 hover:border-amberGold transition-all flex items-center justify-center gap-2">
+                            <span>Batafsil ma'lumot</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function openCarModal(carId) {
+            const car = modelsData.find(m => m.id === carId);
+            if (!car) return;
+
+            modalContent.innerHTML = `
+                <div class="pr-8">
+                    <span class="px-3 py-1 rounded-full bg-amberGold/15 border border-amberGold/30 text-amberGold text-xs font-display uppercase tracking-wider">
+                        ${car.year} • ${car.categoryLabel}
+                    </span>
+                    <h2 class="font-display font-black text-2xl sm:text-3xl text-white mt-3">${car.name}</h2>
+                </div>
+
+                <p class="text-slate-300 text-sm sm:text-base leading-relaxed mt-4">
+                    ${car.description}
+                </p>
+
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 my-6">
+                    <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10">
+                        <div class="text-xs text-slate-400">Maksimal Quvvat</div>
+                        <div class="font-display font-bold text-lg text-amberGold mt-0.5">${car.hp} ot kuchi</div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10">
+                        <div class="text-xs text-slate-400">0–100 km/soat</div>
+                        <div class="font-display font-bold text-lg text-white mt-0.5">${car.zeroToHundred}</div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10">
+                        <div class="text-xs text-slate-400">Maksimal Tezlik</div>
+                        <div class="font-display font-bold text-lg text-white mt-0.5">${car.topSpeed}</div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10">
+                        <div class="text-xs text-slate-400">Dvigatel Turi</div>
+                        <div class="font-semibold text-sm text-white mt-1">${car.engine}</div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10">
+                        <div class="text-xs text-slate-400">Quruq Vazni</div>
+                        <div class="font-display font-bold text-base text-white mt-0.5">${car.weight}</div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10">
+                        <div class="text-xs text-slate-400">Ishlab chiqarish soni</div>
+                        <div class="font-display font-bold text-base text-amberGold mt-0.5">${car.production}</div>
+                    </div>
+                </div>
+
+                <div class="p-5 rounded-2xl bg-amberGold/[0.06] border border-amberGold/20">
+                    <h4 class="font-display font-bold text-sm text-amberGold uppercase tracking-wider mb-3">
+                        Asosiy Texnologik Yutuqlari:
+                    </h4>
+                    <ul class="space-y-2">
+                        ${car.highlights.map(h => `
+                            <li class="flex items-start gap-2.5 text-sm text-slate-200">
+                                <i class="fa-solid fa-check text-amberGold mt-1"></i>
+                                <span>${h}</span>
+                            </li>
+                        `).join('')}
+                    </ul>
+                </div>
+            `;
+
+            carModal.classList.remove('hidden');
+            carModal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeCarModal() {
+            carModal.classList.add('hidden');
+            carModal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        closeModalBtn.addEventListener('click', closeCarModal);
+        carModal.addEventListener('click', (e) => {
+            if (e.target === carModal) closeCarModal();
+        });
+
+        modelFilterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                modelFilterBtns.forEach(b => {
+                    b.classList.remove('bg-amberGold', 'text-obsidian', 'shadow-lg', 'shadow-amberGold/20');
+                    b.classList.add('glass-panel', 'text-slate-300');
+                });
+                btn.classList.remove('glass-panel', 'text-slate-300');
+                btn.classList.add('bg-amberGold', 'text-obsidian', 'shadow-lg', 'shadow-amberGold/20');
+                renderModels(btn.dataset.filter);
+            });
+        });
+
+        // ==========================================
+        // 4. TEXNOLOGIK INQILOBLAR TABS
+        // ==========================================
+        const techTabsContainer = document.getElementById('tech-tabs');
+        const techDetailPanel = document.getElementById('tech-detail-panel');
+
+        function renderTechTabs(activeId = 'freevalve') {
+            techTabsContainer.innerHTML = innovationsData.map(tech => {
+                const isActive = tech.id === activeId;
+                return `
+                    <button onclick="renderTechTabs('${tech.id}')" class="w-full text-left p-4 sm:p-5 rounded-2xl border transition-all flex items-center justify-between ${
+                        isActive 
+                        ? 'bg-amberGold text-obsidian border-amberGold shadow-lg shadow-amberGold/20' 
+                        : 'glass-panel text-white border-white/10 hover:border-amberGold/40'
+                    }">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-10 h-10 rounded-xl flex items-center justify-center ${
+                                isActive ? 'bg-obsidian/15 text-obsidian' : 'bg-amberGold/15 text-amberGold'
+                            }">
+                                <i class="fa-solid ${tech.icon}"></i>
+                            </div>
+                            <div>
+                                <div class="font-display font-bold text-sm sm:text-base">${tech.name}</div>
+                                <div class="text-xs ${isActive ? 'text-obsidian/80 font-medium' : 'text-slate-400'}">${tech.tag}</div>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-chevron-right text-xs ${isActive ? 'text-obsidian' : 'text-slate-500'}"></i>
+                    </button>
+                `;
+            }).join('');
+
+            const activeTech = innovationsData.find(t => t.id === activeId);
+            techDetailPanel.innerHTML = `
+                <div>
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amberGold/15 border border-amberGold/30 text-amberGold text-xs font-display uppercase tracking-wider mb-5">
+                        <i class="fa-solid ${activeTech.icon}"></i>
+                        <span>${activeTech.tag}</span>
+                    </div>
+                    <h3 class="font-display font-bold text-2xl sm:text-3xl text-white mb-4">${activeTech.name}</h3>
+                    <p class="text-amberGold/90 font-medium text-base sm:text-lg mb-4 leading-relaxed">
+                        ${activeTech.summary}
+                    </p>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                        ${activeTech.details}
+                    </p>
+                </div>
+
+                <div class="mt-8 pt-5 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <span class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Amaliy Natija:</span>
+                    <span class="px-4 py-2 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs sm:text-sm font-semibold">
+                        <i class="fa-solid fa-circle-check mr-1.5"></i>${activeTech.impact}
+                    </span>
+                </div>
+            `;
+        }
+
+        // ==========================================
+        // 5. INTERAKTIV GRAFIK (QUVVAT VA TEZLIK)
+        // ==========================================
+        const chartContainer = document.getElementById('comparison-chart');
+        const chartHpBtn = document.getElementById('chart-hp-btn');
+        const chartSpeedBtn = document.getElementById('chart-speed-btn');
+        const chartTitle = document.getElementById('chart-title');
+        const chartSubtitle = document.getElementById('chart-subtitle');
+
+        const chartMetrics = [
+            { name: "CC8S (2002)", hp: 655, speed: 390 },
+            { name: "CCR (2004)", hp: 806, speed: 388 },
+            { name: "Agera (2010)", hp: 960, speed: 420 },
+            { name: "One:1 (2014)", hp: 1360, speed: 440 },
+            { name: "Agera RS (2017)", hp: 1360, speed: 447 },
+            { name: "Regera (2015)", hp: 1500, speed: 410 },
+            { name: "Jesko Absolut (2020)", hp: 1600, speed: 531 },
+            { name: "Gemera V8 (2023)", hp: 2300, speed: 400 }
+        ];
+
+        function renderChart(mode = 'hp') {
+            const isHp = mode === 'hp';
+            const maxVal = isHp ? 2300 : 550;
+
+            chartTitle.textContent = isHp 
+                ? "Dvigatel Quvvati Taqqoslanishi (Ot kuchi — HP)" 
+                : "Maksimal Tezlik Ko'rsatkichlari (km/soat)";
+            chartSubtitle.textContent = isHp 
+                ? "2002-yildan 2023-yilgacha ot kuchi ko'rsatkichlarining o'sishi" 
+                : "Qayd etilgan va aerodinamik hisoblangan maksimal tezliklar";
+
+            chartContainer.innerHTML = chartMetrics.map(item => {
+                const value = isHp ? item.hp : item.speed;
+                const unit = isHp ? "HP" : "km/soat";
+                const percentage = Math.round((value / maxVal) * 100);
+
+                return `
+                    <div class="space-y-1.5">
+                        <div class="flex justify-between items-center text-xs sm:text-sm">
+                            <span class="font-display font-semibold text-white">${item.name}</span>
+                            <span class="font-display font-bold text-amberGold">${value.toLocaleString()} ${unit}</span>
+                        </div>
+                        <div class="w-full h-3.5 bg-white/5 rounded-full overflow-hidden p-0.5 border border-white/5">
+                            <div class="h-full rounded-full bg-gradient-to-r from-amber-600 via-amber-500 to-yellow-300 transition-all duration-700" style="width: ${percentage}%"></div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        chartHpBtn.addEventListener('click', () => {
+            chartHpBtn.classList.add('bg-amberGold', 'text-obsidian');
+            chartHpBtn.classList.remove('text-slate-300');
+            chartSpeedBtn.classList.remove('bg-amberGold', 'text-obsidian');
+            chartSpeedBtn.classList.add('text-slate-300');
+            renderChart('hp');
+        });
+
+        chartSpeedBtn.addEventListener('click', () => {
+            chartSpeedBtn.classList.add('bg-amberGold', 'text-obsidian');
+            chartSpeedBtn.classList.remove('text-slate-300');
+            chartHpBtn.classList.remove('bg-amberGold', 'text-obsidian');
+            chartHpBtn.classList.add('text-slate-300');
+            renderChart('speed');
+        });
+
+        // ==========================================
+        // 6. MOBIL MENYU VA INITIALIZATION
+        // ==========================================
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Sahifa yuklanganda barcha bo'limlarni ishga tushirish
+        document.addEventListener('DOMContentLoaded', () => {
+            renderTimeline('all');
+            renderModels('all');
+            renderTechTabs('freevalve');
+            renderChart('hp');
+        });
+    </script>
+</body>
+</html>
